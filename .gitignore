@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+*.nosync/
+.venv*
+node_modules
+dist
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+.pytest_cache/
+.ruff_cache/
+test-results/
+playwright-report/
+docs/
